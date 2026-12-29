@@ -1,0 +1,22 @@
+{
+  "name": "India · Sugarcane yield",
+  "hosts": [
+    "bulks-faostat.fao.org"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "in_sugarcane_yield",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "IN_SUGARCANE_YIELD_ANNUAL.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
